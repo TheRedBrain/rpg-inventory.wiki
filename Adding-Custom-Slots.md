@@ -1,6 +1,8 @@
 # Adding custom slots
 
-Note: This tutorial expects the reader to know the Trinkets data formats and how to create a simple data pack.
+Additional useful information:\
+[Trinkets Data Formats](https://github.com/emilyploszaj/trinkets/wiki/Trinkets-Data-Formats)\
+[Data Packs](https://minecraft.wiki/w/Data_pack)
 
 RPG Inventory uses Trinkets to add several new equipment slots. Unlike the vanilla Trinkets mod, RPG Inventory was initially not designed to support additional slots. However due to popular request, support for additional slots (extra slots) was added.
 
