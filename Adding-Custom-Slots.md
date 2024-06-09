@@ -12,10 +12,16 @@ However there are some differences/limitations.
 
 - group id should be -1 (the default). Groups with other ids will be ignored
 
+Extra slots will be displayed on the right side of the inventory. 
+
 # Customizing existing slots
 
-The positions of 
-RPG Inventory uses the group order to reliably determine the ids of its slots. (The id is used by the screen handler to identify a slot).
-RPG Inventory currently does not implement the "active group" feature, where hovering over a slot may open more slots in the same group.
+The positions of RPG Inventories existing slots are controlled by the server config.
 
-The 
+The existing slots can be overridden or customized using a data pack. Note that the group and slot names of the existing slots are referenced by the mod, which means that replacing them may lead to unexpected behaviour.
+
+# Additional implementation details
+
+Slot Groups with order = 18 are not directly accessible by the player. However they are indirectly interacted with using key binds.
+
+RPG Inventory uses the group order to reliably determine the ids of its slots. (The id is used by the screen handler to identify a slot), which is the reason each slot has to be in a separate group.
